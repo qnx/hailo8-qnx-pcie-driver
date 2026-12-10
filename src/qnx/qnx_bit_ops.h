@@ -1,0 +1,9 @@
+#ifndef _HAILO_QNX_BITOPS_H_
+#define _HAILO_QNX_BITOPS_H_
+
+#define BITS_PER_LONG           32
+#define UL(x)                   ((unsigned long)x)
+#define BIT_MASK(nr)		    (UL(1) << ((nr) % BITS_PER_LONG))
+#define BIT_WORD(nr)		    ((nr) / BITS_PER_LONG)
+
+#endif /* _HAILO_QNX_BITOPS_H_ */
