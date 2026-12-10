@@ -41,11 +41,11 @@ scp build/nto-aarch64-le/hailo8-qnx-pcie-driver qnxuser@$TARGET_HOST:/tmp
 
 ## Notice on Software Maturity and Quality
 
-The software included in this repository is classified under our Software Maturity Standard as Experimental Software – Software Quality and Maturity Level (SQML) 1.
+The software included in this repository is classified under the QNX Software Maturity Standard as Experimental Software.
 
 As defined in the [QNX Development License Agreement](http://www.qnx.com/download/feature.html?programid=68651), Experimental Software represents early-stage deliverables intended for evaluation or proof-of-concept purposes.
 
-SQML 1 indicates that this software is provided without one or more of the following:
+Experimental software is provided without one or more of the following:
 
 - Formal requirements
 - Formal design or architecture
@@ -57,4 +57,4 @@ SQML 1 indicates that this software is provided without one or more of the follo
 
 Additionally, this software is not monitored or scanned under our Cybersecurity Management Standard.
 
-No warranties, guarantees, or claims are offered at this SQML level.
+No warranties, guarantees, or claims are offered. Please refer to the QDL for more details about our support and maintenance policy for Experimental Software.
