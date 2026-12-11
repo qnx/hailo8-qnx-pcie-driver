@@ -1,3 +1,8 @@
+// SPDX-License-Identifier: GPL-2.0
+/**
+ * Copyright (c) 2026 BlackBerry Limited. All rights reserved.
+ **/
+
 #include "qnx_monitor.h"
 #include <errno.h>
 #include <stdlib.h>

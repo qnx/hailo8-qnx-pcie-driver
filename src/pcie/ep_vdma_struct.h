@@ -1,3 +1,8 @@
+// SPDX-License-Identifier: GPL-2.0
+/**
+ * Copyright (c) 2026 BlackBerry Limited. All rights reserved.
+ **/
+
 #ifndef _HAILO_VDMA_STRUCTURES_H_
 #define _HAILO_VDMA_STRUCTURES_H_
 
