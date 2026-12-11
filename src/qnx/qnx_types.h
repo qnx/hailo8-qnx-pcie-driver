@@ -1,3 +1,8 @@
+// SPDX-License-Identifier: GPL-2.0
+/**
+ * Copyright (c) 2019-2022 Hailo Technologies Ltd. All rights reserved.
+ **/
+
 #ifndef _HAILO_QNX_TYPES_H_
 #define _HAILO_QNX_TYPES_H_
 

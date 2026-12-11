@@ -1,3 +1,8 @@
+// SPDX-License-Identifier: GPL-2.0
+/**
+ * Copyright (c) 2026 BlackBerry Limited. All rights reserved.
+ **/
+
 #include "ep_vdma_control.h"
 #include "ep_pcie.h"
 #include "qnx/qnx_utils.h"

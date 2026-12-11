@@ -1,3 +1,8 @@
+// SPDX-License-Identifier: GPL-2.0
+/**
+ * Copyright (c) 2026 BlackBerry Limited. All rights reserved.
+ **/
+
 #include "nnc.h"
 #include "pcie/ep_pcie.h"
 #include "common/hailo_devctl_common.h"
